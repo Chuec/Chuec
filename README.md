@@ -19,7 +19,7 @@ I really love learning new things.</h3>
 </p>
 
 
-## `$ whoami`
+## whoami
 
 Hey! I'm **Emmanuel** 👋
 
@@ -42,32 +42,32 @@ I enjoy exploring different areas of IT, from application development to network
 | Infrastructure & Networks | Network configuration and system administration  |
 | Cybersecurity             | Security fundamentals and practical exploration  |
 
-## `$ tech_stack`
+## tech_stack
 
 **Programming Languages**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,c,cpp,js,php](https://skillicons.dev/icons?i=python,c,cpp,js,php)" />
-\</p>
+<p>
+&#x20; <img src="[https://skillicons.dev/icons?i=python,c,cpp,js,php](https://skillicons.dev/icons?i=python,c,cpp,js,php)" />
+</p>
 
 **Web Development**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js,php,react](https://skillicons.dev/icons?i=html,css,js,php,react)" /> \</p>
+<p>
+&#x20; <img src="[https://skillicons.dev/icons?i=html,css,js,php,react](https://skillicons.dev/icons?i=html,css,js,php,react)" /> </p>
 
 **Databases**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=mysql](https://skillicons.dev/icons?i=mysql)" />
-\</p>
+<p>
+&#x20; <img src="[https://skillicons.dev/icons?i=mysql](https://skillicons.dev/icons?i=mysql)" />
+</p>
 
 **Operating Systems & Tools**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=linux,ubuntu,windows,git,github,vscode](https://skillicons.dev/icons?i=linux,ubuntu,windows,git,github,vscode)" />
-\</p>
+<p>
+&#x20; <img src="[https://skillicons.dev/icons?i=linux,ubuntu,windows,git,github,vscode](https://skillicons.dev/icons?i=linux,ubuntu,windows,git,github,vscode)" />
+</p>
 
 
-\<p align="center">
-&#x20; \<sub>Stay curious. Keep building. Learning Rust\</sub>
-\</p>
+<p align="center">
+&#x20; <sub>Stay curious. Keep building. Learning Rust\</sub>
+</p>
