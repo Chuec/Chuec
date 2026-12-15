@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRMo-AFB1xio5t9aSwO7jYMmlnfbJyJmD6g2-LFRnctn2fqSF54JU4JbwF&s=10" width="100%" />
+</p>
+
 ## Hi there 👋
 
 <!--
