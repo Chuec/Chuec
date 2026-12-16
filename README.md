@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="../ASSETS/banner.png" />
+  <img src="./ASSETS/banner.png" />
 </p>
 
 # Software Developer || Systems Engineering Student
@@ -9,7 +9,7 @@ system automation and IT infrastructure.<br>
 I really love learning new things.</h3>
 
 <p align="center">
-  <img src="../ASSETS/deogracias.gif" />
+  <img src="./ASSETS/deogracias.gif" />
 </p>
 
 <p align="center">
