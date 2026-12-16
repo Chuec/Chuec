@@ -9,7 +9,7 @@ system automation and IT infrastructure.<br>
 I really love learning new things.</h3>
 
 <p align="center">
-  <img src="./ASSETS/deogracias.gif" />
+  <img src="./ASSETS/deogracias.gif" width="180" alt="GIF"/>
 </p>
 
 <p align="center">
@@ -47,24 +47,25 @@ I enjoy exploring different areas of IT, from application development to network
 **Programming Languages**
 
 <p>
-&#x20; <img src="[https://skillicons.dev/icons?i=python,c,cpp,js,php](https://skillicons.dev/icons?i=python,c,cpp,js,php)" />
+  <img src="https://skillicons.dev/icons?i=python,c,cpp,js,php" alt="Languages" />
 </p>
 
 **Web Development**
 
 <p>
-&#x20; <img src="[https://skillicons.dev/icons?i=html,css,js,php,react](https://skillicons.dev/icons?i=html,css,js,php,react)" /> </p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,php,react" alt="Web" />
+</p>
 
 **Databases**
 
 <p>
-&#x20; <img src="[https://skillicons.dev/icons?i=mysql](https://skillicons.dev/icons?i=mysql)" />
+  <img src="https://skillicons.dev/icons?i=mysql" alt="Databases" />
 </p>
 
 **Operating Systems & Tools**
 
 <p>
-&#x20; <img src="[https://skillicons.dev/icons?i=linux,ubuntu,windows,git,github,vscode](https://skillicons.dev/icons?i=linux,ubuntu,windows,git,github,vscode)" />
+  <img src="https://skillicons.dev/icons?i=linux,ubuntu,windows,git,github,vscode" alt="Tools" />
 </p>
 
 <p align="center">
