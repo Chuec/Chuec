@@ -9,7 +9,7 @@ system automation and IT infrastructure.<br>
 I really love learning new things.</h3>
 
 <p align="center">
-  <img src="https://media.tenor.com/c_LJPrleQOkAAAAi/deogracias-blasphemous.gif" width="180" />
+  <img src="../ASSETS/banner.png" />
 </p>
 
 <p align="center">
