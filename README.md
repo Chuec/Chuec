@@ -33,7 +33,7 @@ I enjoy exploring different areas of IT, from application development to network
 - 🔐 Interested in cybersecurity and information security.
 - 🐧 Comfortable working with Linux and Windows.
 
-## `$ areas_of_interest`
+## areas_of_interest
 
 | Area                      | Focus                                            |
 | ------------------------- | ------------------------------------------------ |
