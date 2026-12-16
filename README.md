@@ -67,6 +67,12 @@ I enjoy exploring different areas of IT, from application development to network
 &#x20; <img src="[https://skillicons.dev/icons?i=linux,ubuntu,windows,git,github,vscode](https://skillicons.dev/icons?i=linux,ubuntu,windows,git,github,vscode)" />
 </p>
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Chuec/Chuec/output/pacman-contribution-graph-dark.svg">
+    <img alt="Pacman contribution graph" src="https://raw.githubusercontent.com/Chuec/Chuec/output/pacman-contribution-graph.svg">
+  </picture>
+</p>
 
 <p align="center">
 &#x20; <sub>Stay curious. Keep building. Learning Rust\</sub>
