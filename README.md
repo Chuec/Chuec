@@ -47,7 +47,7 @@ I enjoy exploring different areas of IT, from application development to network
 **Programming Languages**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,c,cpp,js,php" alt="Languages" />
+  <img src="https://skillicons.dev/icons?i=python,c,cpp,js,php,kotlin" alt="Languages" />
 </p>
 
 **Web Development**
