@@ -2,7 +2,7 @@
   <img src="./ASSETS/banner.png" />
 </p>
 
-# Software Developer || Systems Engineering Student
+# Software Developer || Computer Systems Engineering Student
 
 <h3>I'm interested in software development,<br>
 system automation and IT infrastructure.<br>
